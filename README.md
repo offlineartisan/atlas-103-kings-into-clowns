@@ -1,10 +1,16 @@
 # atlas-103-kings-into-clowns
 
-Poetic resonator & cloud instrument fusing breath, body physical modeling & ethereal clouds
+**Breath cloud** · Freeze and scatter grains of a reed tone.
+
+![Atlas 103 Breath cloud CLAP editor with Breath, Reed, Body and Scatter controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [mtyas/Kings-into-Clowns](https://github.com/mtyas/Kings-into-Clowns) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Poetic resonator & cloud instrument fusing breath, body physical modeling & ethereal clouds
 
 ## Download (Linux & macOS CLAP)
 
