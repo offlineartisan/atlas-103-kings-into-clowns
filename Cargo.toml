@@ -1,6 +1,6 @@
 [package]
 name = "atlas-103-kings-into-clowns"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Poetic resonator & cloud instrument fusing breath, body physical modeling & ethereal clouds"
